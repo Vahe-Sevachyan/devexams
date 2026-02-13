@@ -1,0 +1,537 @@
+[
+  {
+    "id": 1,
+    "img": "https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png",
+    "name": "JavaScript",
+    "questions": [
+      {
+        "id": 1,
+        "text": "Which keyword declares a block-scoped variable?",
+        "options": [
+          { "id": 1, "label": "A", "text": "var", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "let", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "const", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "static", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 2,
+        "text": "What is the output of: console.log(typeof null)?",
+        "options": [
+          { "id": 1, "label": "A", "text": "object", "isCorrect": true },
+          { "id": 2, "label": "B", "text": "null", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "undefined", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "string", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 3,
+        "text": "Which method converts JSON into a JavaScript object?",
+        "options": [
+          { "id": 1, "label": "A", "text": "JSON.parse()", "isCorrect": true },
+          { "id": 2, "label": "B", "text": "JSON.stringify()", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "Object.convert()", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "JSON.toObject()", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 4,
+        "text": "Which operator checks both value and type?",
+        "options": [
+          { "id": 1, "label": "A", "text": "==", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "===", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "!=", "isCorrect": false },
+          { "id": 4, "label": "D", "text": ">=", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 5,
+        "text": "Which array method adds elements to the end?",
+        "options": [
+          { "id": 1, "label": "A", "text": "shift()", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "pop()", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "push()", "isCorrect": true },
+          { "id": 4, "label": "D", "text": "unshift()", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 6,
+        "text": "What does setTimeout() return?",
+        "options": [
+          { "id": 1, "label": "A", "text": "A Promise", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "Interval ID", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "Timeout ID", "isCorrect": true },
+          { "id": 4, "label": "D", "text": "None", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 7,
+        "text": "Which keyword stops execution in a loop?",
+        "options": [
+          { "id": 1, "label": "A", "text": "break", "isCorrect": true },
+          { "id": 2, "label": "B", "text": "stop", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "continue", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "exit", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 8,
+        "text": "Which of the following is NOT a primitive type?",
+        "options": [
+          { "id": 1, "label": "A", "text": "object", "isCorrect": true },
+          { "id": 2, "label": "B", "text": "number", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "boolean", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "string", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 9,
+        "text": "How do you write an arrow function?",
+        "options": [
+          { "id": 1, "label": "A", "text": "function -> {}", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "() => {}", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "() <- {}", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "{} => ()", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 10,
+        "text": "Which value is falsy?",
+        "options": [
+          { "id": 1, "label": "A", "text": "\"false\"", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "0", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "[]", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "\"0\"", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "img": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Typescript_logo_2020.svg",
+    "name": "TypeScript",
+    "questions": [
+      {
+        "id": 1,
+        "text": "TypeScript is a superset of which language?",
+        "options": [
+          { "id": 1, "label": "A", "text": "C#", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "JavaScript", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "Python", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "Java", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 2,
+        "text": "Which keyword is used to define a type alias?",
+        "options": [
+          { "id": 1, "label": "A", "text": "alias", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "type", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "define", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "let", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 3,
+        "text": "Which type means a variable can be ANY value?",
+        "options": [
+          { "id": 1, "label": "A", "text": "unknown", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "any", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "mixed", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "object", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 4,
+        "text": "What does `as` do in TypeScript?",
+        "options": [
+          { "id": 1, "label": "A", "text": "Defines a module", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "Performs type casting", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "Creates a promise", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "Imports dependencies", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 5,
+        "text": "Which config file controls TypeScript settings?",
+        "options": [
+          { "id": 1, "label": "A", "text": "package.json", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "tsconfig.json", "isCorrect": true },
+          { "id": 3, "label": "C", "text": ".babelrc", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "webpack.config.js", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 6,
+        "text": "A function that never returns should use which type?",
+        "options": [
+          { "id": 1, "label": "A", "text": "void", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "never", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "undefined", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "null", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 7,
+        "text": "What is the correct syntax for an interface?",
+        "options": [
+          { "id": 1, "label": "A", "text": "object Car {}", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "type Car {}", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "interface Car {}", "isCorrect": true },
+          { "id": 4, "label": "D", "text": "struct Car {}", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 8,
+        "text": "How do you specify that a property is optional?",
+        "options": [
+          { "id": 1, "label": "A", "text": "property optional", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "property?", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "property!", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "property: any", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 9,
+        "text": "Which flag enables strict typing?",
+        "options": [
+          { "id": 1, "label": "A", "text": "useStrict", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "--strict", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "--typed", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "--check", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 10,
+        "text": "Which type allows only one of several possible string literals?",
+        "options": [
+          { "id": 1, "label": "A", "text": "literal union", "isCorrect": true },
+          { "id": 2, "label": "B", "text": "string[]", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "symbol", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "enum", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "img": "https://upload.wikimedia.org/wikipedia/commons/9/95/Vue.js_Logo_2.svg",
+    "name": "Vue",
+    "questions": [
+      {
+        "id": 1,
+        "text": "Which Vue feature is used to store component data?",
+        "options": [
+          { "id": 1, "label": "A", "text": "state()", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "data()", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "get()", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "model()", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 2,
+        "text": "Which directive is used for conditional rendering?",
+        "options": [
+          { "id": 1, "label": "A", "text": "v-show", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "v-if", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "v-condition", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "v-when", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 3,
+        "text": "What is the Composition API function for defining reactive data?",
+        "options": [
+          { "id": 1, "label": "A", "text": "react()", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "state()", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "ref()", "isCorrect": true },
+          { "id": 4, "label": "D", "text": "store()", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 4,
+        "text": "Which file typically mounts the Vue app?",
+        "options": [
+          { "id": 1, "label": "A", "text": "App.vue", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "main.js", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "index.vue", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "root.vue", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 5,
+        "text": "Which directive binds HTML attributes?",
+        "options": [
+          { "id": 1, "label": "A", "text": "v-bind", "isCorrect": true },
+          { "id": 2, "label": "B", "text": "v-link", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "v-attr", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "bind()", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 6,
+        "text": "Which function is used to run code when the component is mounted?",
+        "options": [
+          { "id": 1, "label": "A", "text": "onCreated()", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "onMounted()", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "mounted()", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "init()", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 7,
+        "text": "Which tool is commonly used for state management in Vue 3?",
+        "options": [
+          { "id": 1, "label": "A", "text": "Redux", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "VueX", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "Pinia", "isCorrect": true },
+          { "id": 4, "label": "D", "text": "MobX", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 8,
+        "text": "Which symbol is used for event handling in templates?",
+        "options": [
+          { "id": 1, "label": "A", "text": "@", "isCorrect": true },
+          { "id": 2, "label": "B", "text": "#", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "$", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "%", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 9,
+        "text": "Which lifecycle hook runs before DOM mounting?",
+        "options": [
+          { "id": 1, "label": "A", "text": "beforeMount", "isCorrect": true },
+          { "id": 2, "label": "B", "text": "created", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "mounted", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "onReady", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 10,
+        "text": "Which template directive repeats components for a list?",
+        "options": [
+          { "id": 1, "label": "A", "text": "v-repeat", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "v-for", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "v-each", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "v-map", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "img": "https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg",
+    "name": "React",
+    "questions": [
+      {
+        "id": 1,
+        "text": "What hook is used to manage state in React?",
+        "options": [
+          { "id": 1, "label": "A", "text": "useData()", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "useState()", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "setState()", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "state()", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 2,
+        "text": "What does JSX stand for?",
+        "options": [
+          { "id": 1, "label": "A", "text": "JavaScript XML", "isCorrect": true },
+          { "id": 2, "label": "B", "text": "Java Syntax Extension", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "JSON XML", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "Java XML", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 3,
+        "text": "Which hook runs side effects?",
+        "options": [
+          { "id": 1, "label": "A", "text": "useSide()", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "useEffect()", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "useTask()", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "useAfter()", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 4,
+        "text": "React renders UI using a ____",
+        "options": [
+          { "id": 1, "label": "A", "text": "Virtual DOM", "isCorrect": true },
+          { "id": 2, "label": "B", "text": "Shadow DOM", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "No DOM", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "Local DOM", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 5,
+        "text": "Props in React are ____",
+        "options": [
+          { "id": 1, "label": "A", "text": "mutable", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "read-only", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "write-only", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "temporary", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 6,
+        "text": "Which hook returns a memoized value?",
+        "options": [
+          { "id": 1, "label": "A", "text": "useMemo()", "isCorrect": true },
+          { "id": 2, "label": "B", "text": "useSave()", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "useCache()", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "useState()", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 7,
+        "text": "Which syntax correctly creates a functional component?",
+        "options": [
+          { "id": 1, "label": "A", "text": "class App {}", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "function App() {}", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "component App {}", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "def App {}", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 8,
+        "text": "What does useRef() return?",
+        "options": [
+          { "id": 1, "label": "A", "text": "A reactive value", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "A mutable object", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "A DOM node", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "A CSS class", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 9,
+        "text": "What is the correct syntax to pass props?",
+        "options": [
+          { "id": 1, "label": "A", "text": "<Child props={value} />", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "<Child value={value} />", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "<Child :value='value' />", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "<Child prop:value />", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 10,
+        "text": "Which library is commonly used for React routing?",
+        "options": [
+          { "id": 1, "label": "A", "text": "Next.js Router", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "Vue Router", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "React Router", "isCorrect": true },
+          { "id": 4, "label": "D", "text": "Routing.js", "isCorrect": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "img": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Node.js_logo.svg",
+    "name": "Node / Express",
+    "questions": [
+      {
+        "id": 1,
+        "text": "Node.js is built on which engine?",
+        "options": [
+          { "id": 1, "label": "A", "text": "SpiderMonkey", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "V8", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "WebKit", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "Chakra", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 2,
+        "text": "What command initializes a new Node project?",
+        "options": [
+          { "id": 1, "label": "A", "text": "npm init", "isCorrect": true },
+          { "id": 2, "label": "B", "text": "node init", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "npm start", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "node new", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 3,
+        "text": "Which module is used for file handling?",
+        "options": [
+          { "id": 1, "label": "A", "text": "fs", "isCorrect": true },
+          { "id": 2, "label": "B", "text": "path", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "os", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "http", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 4,
+        "text": "Express is a ____",
+        "options": [
+          { "id": 1, "label": "A", "text": "Database", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "Web framework", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "Template engine", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "Server OS", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 5,
+        "text": "Which object represents the server response in Express?",
+        "options": [
+          { "id": 1, "label": "A", "text": "req", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "res", "isCorrect": true },
+          { "id": 3, "label": "C", "text": "next", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "app", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 6,
+        "text": "Which method creates a new Express app?",
+        "options": [
+          { "id": 1, "label": "A", "text": "express.start()", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "new express()", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "express()", "isCorrect": true },
+          { "id": 4, "label": "D", "text": "express.init()", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 7,
+        "text": "Which middleware parses incoming JSON?",
+        "options": [
+          { "id": 1, "label": "A", "text": "express.body()", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "bodyParser.json()", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "express.json()", "isCorrect": true },
+          { "id": 4, "label": "D", "text": "json.use()", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 8,
+        "text": "Which HTTP verb is used for modifying a resource?",
+        "options": [
+          { "id": 1, "label": "A", "text": "GET", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "POST", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "PUT", "isCorrect": true },
+          { "id": 4, "label": "D", "text": "OPTIONS", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 9,
+        "text": "Which value starts a server listening on a port?",
+        "options": [
+          { "id": 1, "label": "A", "text": "app.start()", "isCorrect": false },
+          { "id": 2, "label": "B", "text": "app.port()", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "app.listen()", "isCorrect": true },
+          { "id": 4, "label": "D", "text": "app.begin()", "isCorrect": false }
+        ]
+      },
+      {
+        "id": 10,
+        "text": "Which module handles environment variables?",
+        "options": [
+          { "id": 1, "label": "A", "text": "dotenv", "isCorrect": true },
+          { "id": 2, "label": "B", "text": "envConfig", "isCorrect": false },
+          { "id": 3, "label": "C", "text": "express-env", "isCorrect": false },
+          { "id": 4, "label": "D", "text": "fs", "isCorrect": false }
+        ]
+      }
+    ]
+  }
+]
